@@ -1,7 +1,5 @@
 etiqueta = input("Ingrese la etiqueta de rastreo: ")
 
-En esta parte el programa le pedira al usuario que ingrese una etiqueta de rastreo utilizando la función input()
-
 if etiqueta == "" or etiqueta is None:
     print("Error: etiqueta vacía")
 
