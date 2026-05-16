@@ -14,4 +14,5 @@ if numero == 42:
 En esta sección verificamos si el número es igual a 42. Si ocurre, el programa muestra un mensaje de alerta y utiliza break para detener completamente el proceso
 
 print(f"Procesando registro ID: {numero}")
+
 Para terminar, el programa imprime los registros válidos utilizando un f-string para mostrar el número correspondiente
